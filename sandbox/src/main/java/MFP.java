@@ -1,6 +1,7 @@
-public class MFP {
-
- public static void main(String[] args){
-	System.out.println("Hello World");
- }
+public class MFP
+{
+     public static void main(String[] args)
+     {
+        System.out.println("Hello World");
+     }
 }
