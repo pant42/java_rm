@@ -74,4 +74,34 @@ public class TestBase {
     protected void returnToHomePage() {
         wd.findElement(By.linkText("home page")).click();
     }
+
+    protected void gotoGroupPage() {
+        wd.findElement(By.linkText("groups")).click();
+    }
+
+    protected void initGroupCreation() {
+        wd.findElement(By.name("new")).click();
+    }
+
+    protected void fillGroupForm(GroupData group) {
+        input("group_name", group.getName());
+        input("group_header", group.getHeader());
+        input("group_footer", group.getFooter());
+    }
+
+    protected void submitGroupCreation() {
+        wd.findElement(By.name("submit")).click();
+    }
+
+    protected void selectGroup() {
+        wd.findElement(By.name("selected[]")).click();
+    }
+
+    protected void deleteSelectedGroups() {
+        wd.findElement(By.name("delete")).click();
+    }
+
+    protected void returnToGroupPage() {
+        wd.findElement(By.linkText("group page")).click();
+    }
 }
