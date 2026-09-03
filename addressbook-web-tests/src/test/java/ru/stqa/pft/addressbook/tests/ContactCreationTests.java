@@ -1,13 +1,15 @@
-package ru.stqa.pft.addressbook;
+package ru.stqa.pft.addressbook.tests;
 
 import org.testng.annotations.Test;
+import ru.stqa.pft.addressbook.model.ContactData;
+import ru.stqa.pft.addressbook.TestBase;
 
 public class ContactCreationTests extends TestBase {
 
     @Test
     public void testContactCreation() throws Exception {
-        initContactCreation();
-        fillContactForm(new ContactData(
+        app.contact().initContactCreation();
+        app.contact().fillContactForm(new ContactData(
                 "firstname",
                 "lastname",
                 "address",
@@ -16,7 +18,7 @@ public class ContactCreationTests extends TestBase {
                 "333",
                 "a@a.aa"
         ));
-        submitContactCreation();
-        returnToHomePage();
+        app.contact().submitContactCreation();
+        app.contact().returnToHomePage();
     }
 }
